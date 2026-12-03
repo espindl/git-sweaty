@@ -49415,5 +49415,31 @@
     "start_date_local": "2026-12-01T12:07:55",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 11039.23046875,
+    "elevation_gain": 23.930000007152557,
+    "id": "25267745569",
+    "moving_time": 3238.8569946289062,
+    "name": "Derby - 5x1000m@3:50",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-02T12:13:51",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 10996.830078125,
+    "elevation_gain": 140.99000000953674,
+    "id": "25278635154",
+    "moving_time": 3493.0,
+    "name": "Derby Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-03T11:57:39",
+    "type": "Run",
+    "year": 2026
   }
 ]

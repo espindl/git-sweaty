@@ -33876,6 +33876,24 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25256274178",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 12,
+      "name": "Derby - 5x1000m@3:50",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25267745569",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 11,
+      "name": "Derby Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25278635154",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -66540,6 +66558,24 @@
           "distance": 11008.2197265625,
           "elevation_gain": 140.50999999046326,
           "moving_time": 3723.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25267745569"
+          ],
+          "count": 1,
+          "distance": 11039.23046875,
+          "elevation_gain": 23.930000007152557,
+          "moving_time": 3238.8569946289062
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "25278635154"
+          ],
+          "count": 1,
+          "distance": 10996.830078125,
+          "elevation_gain": 140.99000000953674,
+          "moving_time": 3493.0
         }
       },
       "TrailRun": {
@@ -66555,7 +66591,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:58:01.580419+00:00",
+  "generated_at": "2026-12-03T17:04:43.572518+00:00",
   "other_bucket": "OtherSports",
   "repo": "espindl/git-sweaty",
   "source": "garmin",
