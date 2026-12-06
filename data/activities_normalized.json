@@ -49467,5 +49467,18 @@
     "start_date_local": "2026-12-05T09:23:00",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 28031.5,
+    "elevation_gain": 153.14000000059605,
+    "id": "25310561211",
+    "moving_time": 9284.0,
+    "name": "Derby Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-06T10:51:50",
+    "type": "Run",
+    "year": 2026
   }
 ]
