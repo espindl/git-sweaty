@@ -34011,6 +34011,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25453043990",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 12,
+      "name": "Derby Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25472866789",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -66802,6 +66811,15 @@
           "distance": 30011.5390625,
           "elevation_gain": 179.44999998807907,
           "moving_time": 9203.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25472866789"
+          ],
+          "count": 1,
+          "distance": 11009.2001953125,
+          "elevation_gain": 135.1899999976158,
+          "moving_time": 3491.574951171875
         }
       },
       "TrailRun": {
@@ -66817,7 +66835,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T22:26:00.364394+00:00",
+  "generated_at": "2026-12-22T20:43:37.367028+00:00",
   "other_bucket": "OtherSports",
   "repo": "espindl/git-sweaty",
   "source": "garmin",
