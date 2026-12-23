@@ -49623,5 +49623,18 @@
     "start_date_local": "2026-12-22T12:01:37",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 10021.849609375,
+    "elevation_gain": 36.270000010728836,
+    "id": "25483369312",
+    "moving_time": 2946.6930084228516,
+    "name": "Derby - 4x1000m@3:48",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-23T12:16:28",
+    "type": "Run",
+    "year": 2026
   }
 ]
